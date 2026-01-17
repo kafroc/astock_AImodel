@@ -1,0 +1,7 @@
+akshare
+pandas
+numpy
+scikit-learn
+streamlit
+joblib
+openpyxl

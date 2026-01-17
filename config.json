@@ -1,0 +1,10 @@
+{
+    "rebuild_model": true,
+    "target_stock_code": "300476",
+    "backtest_year": 2,
+    "stop_loss_threshold": 0.05,
+    "stop_profit_threshold": 0.1,
+    "model_path": "300476_stock_model.pkl",
+    "init_capital": 1000000,
+    "max_hold_days": 22
+}
